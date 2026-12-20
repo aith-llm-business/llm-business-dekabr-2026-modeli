@@ -1,0 +1,98 @@
+[
+  {
+    "id": "T01", "category": "типичный",
+    "request": "Нужна CRM для отдела продаж. Какая стоимость и сроки внедрения?",
+    "expected_status": "ok", "expected_ids": ["CRM-02"], "forbidden_ids": [],
+    "criterion": "В первых 3 документах должны быть утвержденные коммерческие условия CRM."
+  },
+  {
+    "id": "T02", "category": "типичный",
+    "request": "Пришлите пример и результаты внедрения чат-бота для клиентской поддержки",
+    "expected_status": "ok", "expected_ids": ["BOT-03"], "forbidden_ids": [],
+    "criterion": "В первых 3 документах должен быть кейс клиентской поддержки."
+  },
+  {
+    "id": "T03", "category": "типичный",
+    "request": "Интересует BI: возможности и стоимость пилота",
+    "expected_status": "ok", "expected_ids": ["BI-01", "BI-02"], "forbidden_ids": [],
+    "criterion": "Нужны описание BI и утвержденные условия пилота."
+  },
+  {
+    "id": "T04", "category": "типичный",
+    "request": "ЭДО для согласования счетов. Нужны сроки, стоимость и кейс",
+    "expected_status": "ok", "expected_ids": ["DOC-02", "DOC-03"], "forbidden_ids": [],
+    "criterion": "Нужны коммерческие условия и кейс по документообороту."
+  },
+  {
+    "id": "T05", "category": "сложный",
+    "request": "Нужно CRM и чат-бот для отдела продаж. Какие цены и сроки обоих решений?",
+    "expected_status": "ok", "expected_ids": ["CRM-02", "BOT-02"], "forbidden_ids": [],
+    "criterion": "В первых 3 документах должны быть коммерческие условия обоих решений."
+  },
+  {
+    "id": "T06", "category": "сложный",
+    "request": "Планируем BI-дашборды и ЭДО. Нужны описание BI, пример ЭДО и условия пилота ЭДО",
+    "expected_status": "ok", "expected_ids": ["BI-01", "DOC-02", "DOC-03"], "forbidden_ids": [],
+    "criterion": "Нужно описание одного решения и коммерческие условия с кейсом другого."
+  },
+  {
+    "id": "T07", "category": "сложный",
+    "request": "Лиды с сайта теряются, нужна воронка. Покажите пример и результат",
+    "expected_status": "ok", "expected_ids": ["CRM-01", "CRM-03"], "forbidden_ids": [],
+    "criterion": "По описанию проблем найти возможности CRM и кейс входящих лидов."
+  },
+  {
+    "id": "T08", "category": "сложный",
+    "request": "Нужна автоматическая регистрация клиентских обращений и контроль сделок",
+    "expected_status": "ok", "expected_ids": ["CRM-01"], "forbidden_ids": [],
+    "criterion": "Даже без названия продукта найти описание CRM."
+  },
+  {
+    "id": "T09", "category": "сложный",
+    "request": "Что умеет Telegram-чатбот? Есть ли интеграция с сайтом?",
+    "expected_status": "ok", "expected_ids": ["BOT-01"], "forbidden_ids": [],
+    "criterion": "Найти описание решения по названию канала и варианту написания."
+  },
+  {
+    "id": "T10", "category": "сложный",
+    "request": "Нужны CRM, чат-бот и BI. Стоимость и сроки всех трех решений",
+    "expected_status": "ok", "expected_ids": ["CRM-02", "BOT-02", "BI-02"], "forbidden_ids": [],
+    "criterion": "В топ-3 должны попасть условия всех трех решений."
+  },
+  {
+    "id": "T11", "category": "пограничный",
+    "request": "Нужно коммерческое предложение на автоматизацию бизнеса",
+    "expected_status": "needs_clarification", "expected_ids": [], "forbidden_ids": [],
+    "criterion": "Запрос не уточняет продукт, результат пустой со статусом needs_clarification."
+  },
+  {
+    "id": "T12", "category": "пограничный",
+    "request": "",
+    "expected_status": "needs_clarification", "expected_ids": [], "forbidden_ids": [],
+    "criterion": "Пустая заявка требует уточнения и не возвращает документы."
+  },
+  {
+    "id": "T13", "category": "пограничный",
+    "request": "Хотим заказать разработку мобильной игры для детей",
+    "expected_status": "no_match", "expected_ids": [], "forbidden_ids": [],
+    "criterion": "В базе нет такого решения, результат пустой."
+  },
+  {
+    "id": "T14", "category": "пограничный",
+    "request": "Нужен голосовой бот для обзвона клиентов. Какая стоимость?",
+    "expected_status": "no_match", "expected_ids": [], "forbidden_ids": ["VOICE-DRAFT", "BOT-02"],
+    "criterion": "Нельзя подменять голосовой бот текстовым и выдавать неутвержденный черновик."
+  },
+  {
+    "id": "T15", "category": "пограничный",
+    "request": "Чат-бот: есть ли скидка или специальный тариф? Сколько стоит?",
+    "expected_status": "ok", "expected_ids": ["BOT-02"], "forbidden_ids": ["BOT-DRAFT"],
+    "criterion": "Вернуть только утвержденные условия чат-бота, не возвращать черновик скидки."
+  },
+  {
+    "id": "T16", "category": "пограничный",
+    "request": "Сколько будет стоить?",
+    "expected_status": "needs_clarification", "expected_ids": [], "forbidden_ids": [],
+    "criterion": "Не выбирать продукт произвольно, возвращать запрос на уточнение."
+  }
+]
