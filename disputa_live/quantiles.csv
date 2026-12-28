@@ -1,0 +1,13 @@
+﻿model_key,mode,metric,n_all,n_measured,n_missing,p50,p90,p95
+nova_micro,api,duration_s,16,16,0,4.731192100036424,11.202640150033403,12.005145950010046
+nova_micro,api,input_tokens,16,16,0,900.0,1809.0,1830.5
+nova_micro,api,output_tokens,16,16,0,430.0,745.0,822.75
+nova_micro,api,total_tokens,16,16,0,1314.5,2559.0,2658.25
+gemini_hydrogen,api,duration_s,16,16,0,20.389846200007014,28.292201549978927,30.588939924986335
+gemini_hydrogen,api,input_tokens,16,16,0,618.0,1266.0,1277.0
+gemini_hydrogen,api,output_tokens,16,16,0,1024.5,2400.0,2400.0
+gemini_hydrogen,api,total_tokens,16,16,0,1642.0,3653.0,3677.0
+gpt_oss_20b,api,duration_s,16,16,0,4.338437000056729,9.695990649983287,10.268545375030953
+gpt_oss_20b,api,input_tokens,16,16,0,667.5,1318.0,1322.5
+gpt_oss_20b,api,output_tokens,16,16,0,633.0,1342.5,1471.25
+gpt_oss_20b,api,total_tokens,16,16,0,1305.0,2651.0,2798.75

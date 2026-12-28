@@ -1,0 +1,5 @@
+﻿model_key,model,provider,dataset,solved_month,fixed_month_rub,variable_per_solved_rub,total_month_rub,full_per_solved_rub,capacity_solved_month
+nova_micro,Amazon Nova Micro,Disputa,ACTUAL_API,300,0.0,0.010584937898181818,3.175481369454545,0.010584937898181818,
+gemini_hydrogen,Gemini 4 Hydrogen,Disputa,ACTUAL_API,300,0.0,1.3284754341818181,398.54263025454543,1.3284754341818181,
+gpt_oss_20b,gpt-oss-20b,Disputa,ACTUAL_API,300,0.0,0.03460250408727273,10.380751226181818,0.03460250408727273,
+gpt_oss_20b_local,gpt-oss-20b (свой RTX 5090),Собственное оборудование,LOCAL_ESTIMATE,300,25956.264893333333,0.011539529018181822,25959.726752038787,86.53242250679595,31620

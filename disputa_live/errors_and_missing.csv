@@ -1,0 +1,16 @@
+﻿run_id,case_id,model_key,mode,status,reason,calls,failed_calls,missing_cost_calls,missing_usage_calls,api_cost_rub,known_cost_rub
+05fd3703e51d-gpt_oss_20b-T08-r1,T08,gpt_oss_20b,api,not_solved,unexpected_outcome,1,0,0,0,0.0105000928,0.0105000928
+05fd3703e51d-nova_micro-T09-r1,T09,nova_micro,api,error,invalid_result:invalid_schema,2,2,0,0,0.01285974704,0.01285974704
+05fd3703e51d-nova_micro-T08-r1,T08,nova_micro,api,not_solved,unexpected_outcome,1,0,0,0,0.00254557632,0.00254557632
+05fd3703e51d-gpt_oss_20b-T04-r1,T04,gpt_oss_20b,api,error,"invalid_result:Expecting ',' delimiter: line 1 column 307 (char 306)",2,2,0,0,0.027423097279999996,0.027423097279999996
+05fd3703e51d-gemini_hydrogen-T10-r1,T10,gemini_hydrogen,api,error,invalid_result:Unterminated string starting at: line 1 column 610 (char 609),2,2,0,0,1.6322648159999997,1.6322648159999997
+05fd3703e51d-nova_micro-T07-r1,T07,nova_micro,api,error,invalid_result:invalid_schema,2,2,0,0,0.01462559728,0.01462559728
+05fd3703e51d-gemini_hydrogen-T09-r1,T09,gemini_hydrogen,api,error,missing_content,2,2,0,0,1.624893456,1.624893456
+05fd3703e51d-gemini_hydrogen-T08-r1,T08,gemini_hydrogen,api,not_solved,unexpected_outcome,1,0,0,0,0.1812126,0.1812126
+05fd3703e51d-gemini_hydrogen-T06-r1,T06,gemini_hydrogen,api,error,invalid_result:Unterminated string starting at: line 1 column 865 (char 864),2,2,0,0,1.625630592,1.625630592
+05fd3703e51d-gemini_hydrogen-T05-r1,T05,gemini_hydrogen,api,error,invalid_result:Unterminated string starting at: line 1 column 1109 (char 1108),2,2,0,0,1.6307905440000001,1.6307905440000001
+05fd3703e51d-gpt_oss_20b-T02-r1,T02,gpt_oss_20b,api,error,"invalid_result:Expecting ',' delimiter: line 1 column 307 (char 306)",2,2,0,0,0.049191542399999996,0.049191542399999996
+05fd3703e51d-nova_micro-T03-r1,T03,nova_micro,api,error,invalid_result:invalid_schema,2,2,0,0,0.011753224,0.011753224
+05fd3703e51d-gpt_oss_20b-T03-r1,T03,gpt_oss_20b,api,error,invalid_result:missing_bullets,2,2,0,0,0.04598827696,0.04598827696
+05fd3703e51d-nova_micro-T06-r1,T06,nova_micro,api,not_solved,retrieval_missing_expected_context,1,0,0,0,0.007109267199999999,0.007109267199999999
+05fd3703e51d-gpt_oss_20b-T06-r1,T06,gpt_oss_20b,api,not_solved,retrieval_missing_expected_context,2,1,0,0,0.05803226016,0.05803226016

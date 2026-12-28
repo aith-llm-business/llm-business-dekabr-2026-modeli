@@ -1,0 +1,4 @@
+﻿api_model_key,api_variable_per_solved_rub,local_variable_per_solved_rub,theoretical_intersection_solved_month,intersection_within_capacity,server_cheaper_from,server_cheaper_to,capacity_solved_month,conclusion
+nova_micro,0.010584937898181818,0.011539529018181822,,False,,,31620,no_server_savings_within_capacity
+gemini_hydrogen,1.3284754341818181,0.011539529018181822,19709.588592398602,True,19710,31620,31620,server_cheaper_in_range
+gpt_oss_20b,0.03460250408727273,0.011539529018181822,1125451.7171169312,False,,,31620,no_server_savings_within_capacity
