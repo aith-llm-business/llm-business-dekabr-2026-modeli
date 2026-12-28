@@ -1,0 +1,4 @@
+﻿model_key,mode,runs,solved,not_solved,technical_errors,runs_with_missing_cost,runs_with_missing_tokens,calls,failed_calls,missing_cost_calls,missing_usage_calls,known_api_cost_rub_lower_bound,total_api_cost_rub,api_cost_per_solved_rub
+nova_micro,api,16,11,2,3,0,0,20,7,0,0,0.11643431688,0.11643431688,0.010584937898181818
+gemini_hydrogen,api,16,11,1,4,0,0,23,11,0,0,14.613229775999999,14.613229775999999,1.3284754341818181
+gpt_oss_20b,api,16,11,2,3,0,0,20,7,0,0,0.38062754496,0.38062754496,0.03460250408727273

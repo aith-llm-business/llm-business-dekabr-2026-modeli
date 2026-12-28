@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-26",
+  "currency": "RUB",
+  "api_base": "https://openrouter.ai/api/v1/chat/completions",
+  "temperature": 0.0,
+  "max_tokens": 1200,
+  "timeout_s": 90,
+  "max_attempts": 2,
+  "retry_delay_s": 2,
+  "models": [
+    {
+      "key": "gpt4o_mini",
+      "name": "GPT-4o mini (2024-07-18)",
+      "id": "openai/gpt-4o-mini-2024-07-18",
+      "provider": "OpenAI",
+      "provider_slug": "openai",
+      "source": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+      "provider_price_source": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+      "ttft_s": 0.6,
+      "decode_tok_s": 42,
+      "reasoning_tokens_estimate": 0,
+      "reasoning": null,
+      "input_per_m_rub": 12.2856,
+      "output_per_m_rub": 49.1424,
+      "cache_read_per_m_rub": 6.1428,
+      "cache_write_per_m_rub": null
+    },
+    {
+      "key": "gemini_flash_lite",
+      "name": "Gemini 2.5 Flash-Lite (2025-07-22)",
+      "id": "google/gemini-2.5-flash-lite",
+      "provider": "Google AI Studio",
+      "provider_slug": "google-ai-studio",
+      "source": "https://openrouter.ai/google/gemini-2.5-flash-lite",
+      "ttft_s": 0.3,
+      "decode_tok_s": 181,
+      "reasoning_tokens_estimate": 0,
+      "reasoning": {
+        "enabled": false
+      },
+      "input_per_m_rub": 8.1904,
+      "output_per_m_rub": 32.7616,
+      "cache_read_per_m_rub": 0.81904,
+      "cache_write_per_m_rub": 6.82506032
+    },
+    {
+      "key": "gpt_oss_20b",
+      "name": "gpt-oss-20b (2025-08-05)",
+      "id": "openai/gpt-oss-20b",
+      "provider": "Darkbloom",
+      "provider_slug": "darkbloom",
+      "source": "https://openrouter.ai/openai/gpt-oss-20b",
+      "weights": "https://huggingface.co/openai/gpt-oss-20b",
+      "license": "https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE",
+      "ttft_s": 0.76,
+      "decode_tok_s": 87,
+      "reasoning_tokens_estimate": 150,
+      "reasoning": {
+        "effort": "low"
+      },
+      "input_per_m_rub": 1.392368,
+      "output_per_m_rub": 6.96184,
+      "cache_read_per_m_rub": 0.696184,
+      "cache_write_per_m_rub": null
+    }
+  ],
+  "rub_per_credit": 81.904,
+  "exchange_rate_date": "2026-12-26",
+  "exchange_rate_source": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=26.12.2026"
+}

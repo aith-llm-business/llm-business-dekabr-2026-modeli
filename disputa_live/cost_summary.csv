@@ -1,0 +1,4 @@
+﻿dataset,model_key,model,provider,runs,solved,api_cost_set_rub,credit_fee_set_rub,external_cost_set_rub,cost_set_rub,variable_per_solved_rub,mean_calls_per_run,mean_input_per_run,mean_output_per_run,mean_time_s,p95_time_s,known_api_cost_lower_bound,runs_missing_cost
+ACTUAL_API,nova_micro,Amazon Nova Micro,Disputa,16,11,0.11643431688,0.0,0.0,0.11643431688,0.010584937898181818,1.25,984.5625,388.5,5.957239543749893,12.005145950010046,0.11643431688,0
+ACTUAL_API,gemini_hydrogen,Gemini 4 Hydrogen,Disputa,16,11,14.613229775999999,0.0,0.0,14.613229775999999,1.3284754341818181,1.4375,803.5,1326.125,17.74604836875369,30.588939924986335,14.613229775999999,0
+ACTUAL_API,gpt_oss_20b,gpt-oss-20b,Disputa,16,11,0.38062754496,0.0,0.0,0.38062754496,0.03460250408727273,1.25,739,653.625,5.522099975001765,10.268545375030953,0.38062754496,0

@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-26",
+  "currency": "RUB",
+  "api_base": "https://disputa.ru/api/llm/v1/chat/completions",
+  "temperature": 0.0,
+  "max_tokens": 1200,
+  "timeout_s": 90,
+  "max_attempts": 2,
+  "retry_delay_s": 2,
+  "rub_per_credit": 81.904,
+  "exchange_rate_date": "2026-12-26",
+  "gateway": "disputa",
+  "key_env": "OPENAI_API_KEY",
+  "models": [
+    {
+      "key": "nova_micro",
+      "name": "Amazon Nova Micro",
+      "id": "amazon/nova-micro-v1",
+      "provider": "Disputa"
+    },
+    {
+      "key": "gemini_hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "id": "google/gemini-4-hydrogen",
+      "provider": "Disputa"
+    },
+    {
+      "key": "gpt_oss_20b",
+      "name": "gpt-oss-20b",
+      "id": "openai/gpt-oss-20b",
+      "provider": "Disputa",
+      "weights": "https://huggingface.co/openai/gpt-oss-20b",
+      "license": "https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "job_id": "05fd3703e51d",
+  "mode": "api",
+  "date_utc": "2026-12-28T13:23:48.431222+00:00",
+  "repeats": 1,
+  "cases": 16,
+  "requested_runs": 48,
+  "seed": 42,
+  "settings": {
+    "as_of": "2026-12-26",
+    "currency": "RUB",
+    "api_base": "https://disputa.ru/api/llm/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 1200,
+    "timeout_s": 90,
+    "max_attempts": 2,
+    "retry_delay_s": 2,
+    "rub_per_credit": 81.904,
+    "exchange_rate_date": "2026-12-26",
+    "gateway": "disputa",
+    "key_env": "OPENAI_API_KEY",
+    "models": [
+      {
+        "key": "nova_micro",
+        "name": "Amazon Nova Micro",
+        "id": "amazon/nova-micro-v1",
+        "provider": "Disputa"
+      },
+      {
+        "key": "gemini_hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "id": "google/gemini-4-hydrogen",
+        "provider": "Disputa"
+      },
+      {
+        "key": "gpt_oss_20b",
+        "name": "gpt-oss-20b",
+        "id": "openai/gpt-oss-20b",
+        "provider": "Disputa",
+        "weights": "https://huggingface.co/openai/gpt-oss-20b",
+        "license": "https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE"
+      }
+    ]
+  },
+  "economics_snapshot": {
+    "as_of": "2026-12-26",
+    "currency": "RUB",
+    "expected_solved_month": 300,
+    "work_days_month": 22,
+    "work_hours_day": 8,
+    "server_on_hours_month": 720,
+    "lifetime_months": 36,
+    "idle_kw": 0.1,
+    "active_kw": 0.55,
+    "credit_fee_fraction": 0,
+    "peak_factor": 2,
+    "target_peak_utilization": 0.75,
+    "local_prefill_tok_s": 4000,
+    "local_decode_tok_s": 140,
+    "local_overhead_s_per_attempt": 0.25,
+    "scenario_calls_per_run": 1.05,
+    "scenario_api_overhead_s_per_attempt": 0.25,
+    "scenario_chars_per_token": 3,
+    "scenario_draft_output_tokens": 300,
+    "scenario_brief_output_tokens": 100,
+    "scenario_reasoning_tokens_multiplier": 1.0,
+    "slo_p95_s": 15,
+    "exchange_rate_date": "2026-12-26",
+    "server_price_rub": 696183.18096,
+    "electricity_rub_kwh": 12.2856,
+    "space_month_rub": 2457.12,
+    "maintenance_month_rub": 3276.16,
+    "api_fixed_month_rub": 0.0,
+    "external_fixed_month_rub": 0.0,
+    "external_per_run_rub": 0.0,
+    "credit_purchase_rub": 2047.6,
+    "credit_min_fee_rub": 0
+  },
+  "selected_models": [
+    "nova_micro",
+    "gemini_hydrogen",
+    "gpt_oss_20b"
+  ],
+  "file_sha256": {
+    "benchmark.py": "49fa2ef8805be60357b1d9ac05e46dc35d4dd16bb661db2ea28a4dd17ff8282d",
+    "pipeline.py": "260046eeb97819b494e6a91487e5a97293be960e5b4a5c94ccc89747d7816e40",
+    "context_search.py": "f266873919535b42f9c392f1cffbff57641a74f401541e36fb3b5b9ef69d5b20",
+    "data/materials.json": "e78a1fb0aca980d5ab89a88362d79e052f8a322cf5eeac0a6365deb36c2ea613",
+    "tests/cases.json": "d06e45499069bfeb01a76aaa3c6ab10c4dc8a40be852dcc687c52919857671c4",
+    "config/models_disputa.json": "97164b2bd0795b9ffc1fc2c5cea32420d8eed28f846f95a59e31e16ec03764df",
+    "config/economics.json": "2fbc86357d4589c92954ceb9a0a728deac7ec0e181cd47d7680abe8945c001e7"
+  }
+}

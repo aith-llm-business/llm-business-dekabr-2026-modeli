@@ -1,0 +1,22 @@
+{
+  "model_key": "gpt_oss_20b_local",
+  "solved_rate": 0.6875,
+  "service_seconds_per_run": 5.166,
+  "mean_calls_per_run": 1.25,
+  "mean_input_tokens_per_run": 739,
+  "mean_output_tokens_per_run": 653.625,
+  "capacity_solved_month": 31620,
+  "depreciation_month_rub": 19338.421693333334,
+  "idle_electricity_month_rub": 884.5632,
+  "placement_month_rub": 2457.12,
+  "maintenance_month_rub": 3276.16,
+  "external_fixed_month_rub": 0.0,
+  "fixed_month_rub": 25956.264893333333,
+  "electricity_variable_per_solved_rub": 0.011539529018181822,
+  "external_variable_per_solved_rub": 0.0,
+  "variable_per_solved_rub": 0.011539529018181822,
+  "work_hours": 176,
+  "server_on_hours": 720,
+  "peak_factor": 2,
+  "target_peak_utilization": 0.75
+}
